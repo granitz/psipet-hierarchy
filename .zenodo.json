@@ -1,0 +1,29 @@
+{
+  "title": "psipet-hierarchy: analysis code for \"Directed brain hierarchy and symptom improvement after psilocybin in major depression: a secondary analysis of a randomized controlled trial\"",
+  "upload_type": "software",
+  "description": "Analysis code, executed notebook and aggregate results for a secondary neuroimaging analysis of a double-blind, placebo-controlled randomized trial of psilocybin in major depressive disorder (ClinicalTrials.gov NCT04630964). Whole-brain effective connectivity is estimated with a linearized Hopf model and its hierarchy quantified by trophic analysis. No individual participant data are included.",
+  "creators": [
+    {
+      "name": "Kastrati, Gránit",
+      "affiliation": "Department of Clinical Neuroscience, Karolinska Institutet, Stockholm, Sweden"
+    }
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": [
+    "psilocybin",
+    "major depressive disorder",
+    "effective connectivity",
+    "whole-brain modelling",
+    "trophic coherence",
+    "brain hierarchy",
+    "resting-state fMRI"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.1001/jamanetworkopen.2026.12589",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ]
+}
